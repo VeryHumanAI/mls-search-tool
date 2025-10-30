@@ -378,7 +378,7 @@ export function PropertyResults({ results, onPageChange, onFilterChange }: Prope
 
               {/* Drive Time Polygons */}
               {results.driveTimePolygons.length > 0 && (
-                <div>
+                <>
                   {results.driveTimePolygons.map((polygon, index) => {
                     // Skip rendering if this isochrone is toggled off
                     if (visibleIsochrones[index] === false) return null;
@@ -455,7 +455,7 @@ export function PropertyResults({ results, onPageChange, onFilterChange }: Prope
                       />
                     );
                   })}
-                </div>
+                </>
               )}
 
               {/* Property Markers */}
